@@ -1,0 +1,52 @@
+:root {
+  /* Brand Colors */
+  --purple-500: #7c3aed;
+  --purple-600: #6d28d9;
+  --purple-100: #ede9fe;
+  --purple-50: #f5f3ff;
+
+  --yellow-400: #facc15;
+  --yellow-500: #eab308;
+
+  --orange-500: #f97316;
+  --orange-600: #ea580c;
+
+  --green-500: #65a30d;
+  --green-600: #4d7c0f;
+  --green-light: #84cc16;
+
+  --teal-400: #2dd4bf;
+  --teal-500: #14b8a6;
+
+  --pink-500: #f43f5e;
+  --pink-400: #fb7185;
+
+  --blue-500: #3b82f6;
+  --blue-600: #2563eb;
+  --blue-50: #eff6ff;
+
+  --cream-50: #fef9ec;
+  --cream-border: #fde68a;
+
+  /* Neutrals */
+  --text-dark: #1e293b;
+  --text-muted: #64748b;
+  --white: #ffffff;
+  --border-light: #e2e8f0;
+
+  /* Typography */
+  --font-display: 'Fredoka', system-ui, -apple-system, sans-serif;
+  --font-body: 'Nunito', system-ui, -apple-system, sans-serif;
+
+  /* Layout */
+  --container-max: 1120px;
+  --radius-lg: 20px;
+  --radius-md: 14px;
+  --radius-pill: 9999px;
+
+  /* Shadows */
+  --shadow-sm: 0 4px 12px rgba(15, 23, 42, 0.06);
+  --shadow-md: 0 10px 25px rgba(15, 23, 42, 0.08);
+  --shadow-lg: 0 18px 36px rgba(124, 58, 237, 0.14);
+}
+
